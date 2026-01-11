@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Indexer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="box">
+<h2>Google Indexing Tool</h2>
+<form method="post" action="/index">
+<input name="url" placeholder="https://example.com/page" required>
+<button>Index URL</button>
+</form>
+</div>
+</body>
+</html>
